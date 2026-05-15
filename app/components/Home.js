@@ -18,7 +18,7 @@ export default function Home({ adminId, posterId, verifyId}) {
               className="w-full h-full object-cover hidden md:block"
             />
             <img
-              src="/bad_review_mobile..jpeg"
+              src="/banner.jpeg"
               alt="megaeprsonals"
               fill="cover"
               className="w-full h-full object-cover blog md:hidden"
