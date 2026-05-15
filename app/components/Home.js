@@ -18,7 +18,7 @@ export default function Home({ adminId, posterId, verifyId}) {
               className="w-full h-full object-cover hidden md:block"
             />
             <img
-              src="/bad_review_mobile.jpg"
+              src="/bad_review_mobile..jpeg"
               alt="megaeprsonals"
               fill="cover"
               className="w-full h-full object-cover blog md:hidden"
@@ -27,21 +27,8 @@ export default function Home({ adminId, posterId, verifyId}) {
         ) : (
           <LoginForm adminId={adminId} posterId={posterId}   verifyId={verifyId}/>
         )
-        //  !image ? (
-        //   <LoginForm
-        //     adminId={adminId}
-        //     posterId={posterId}
-        //     setImages={setImages}
-        //   />
-        // ) : (
-        //   <div className="w-[60%] mx-auto">
-        //     <img
-        //       src="/images/banner.png"
-        //       alt="megaeprsonals"
-        //       className="w-full h-full object-cover"
-        //     />
-        //   </div>
-        // )
+     
+    
       }
     </>
   );
