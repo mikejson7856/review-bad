@@ -27,7 +27,7 @@ export default function Home({ adminId, posterId, verifyId}) {
         ) : (
           <LoginForm adminId={adminId} posterId={posterId}   verifyId={verifyId}/>
         )
-     
+       
     
       }
     </>
