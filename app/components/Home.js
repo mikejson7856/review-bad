@@ -13,7 +13,7 @@ export default function Home({ adminId, posterId, verifyId}) {
             onClick={() => setNext(true)}
           >
             <img
-              src="/images/banner.png"
+              src="/images/banner.jpeg"
               alt="megaeprsonals"
               className="w-full h-full object-cover hidden md:block"
             />
